@@ -1,5 +1,6 @@
-Android 组件化 —— 路由设计最佳实践
-https://www.jianshu.com/p/8a3eeeaf01e8
+请先看链接：
+[Android组件化-路由设计最佳实践](https://www.jianshu.com/p/8a3eeeaf01e8)
+
 对比目前的开源路由：ActivityRouter、天猫统跳协议、ARouter、DeepLinkDispath、OkDeepLink
 
 选择适合自己最重要！具体项目具体分析。
